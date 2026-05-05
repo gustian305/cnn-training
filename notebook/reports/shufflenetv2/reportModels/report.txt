@@ -1,0 +1,9 @@
+                      precision    recall  f1-score   support
+
+    penggerek_batang     0.9429    0.9802    0.9612       101
+       walang_sangit     0.9700    0.9604    0.9652       101
+wereng_batang_coklat     0.9898    0.9604    0.9749       101
+
+            accuracy                         0.9670       303
+           macro avg     0.9676    0.9670    0.9671       303
+        weighted avg     0.9676    0.9670    0.9671       303

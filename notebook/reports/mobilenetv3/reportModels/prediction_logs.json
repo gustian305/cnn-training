@@ -1,0 +1,3032 @@
+[
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8321107029914856,
+    "probabilities": [
+      0.8321107029914856,
+      0.04092027246952057,
+      0.12696899473667145
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.7980554103851318,
+    "probabilities": [
+      0.7980554103851318,
+      0.07564409077167511,
+      0.12630048394203186
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9084762334823608,
+    "probabilities": [
+      0.9084762334823608,
+      0.0330912284553051,
+      0.05843247100710869
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9069743752479553,
+    "probabilities": [
+      0.9069743752479553,
+      0.035158801823854446,
+      0.057866815477609634
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9107399582862854,
+    "probabilities": [
+      0.9107399582862854,
+      0.042760204523801804,
+      0.04649985581636429
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9403365850448608,
+    "probabilities": [
+      0.9403365850448608,
+      0.027062179520726204,
+      0.03260121867060661
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9167634844779968,
+    "probabilities": [
+      0.9167634844779968,
+      0.024544065818190575,
+      0.05869244784116745
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9606149196624756,
+    "probabilities": [
+      0.9606149196624756,
+      0.01758524216711521,
+      0.021799875423312187
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8777639865875244,
+    "probabilities": [
+      0.8777639865875244,
+      0.032299526035785675,
+      0.08993644267320633
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9698216319084167,
+    "probabilities": [
+      0.9698216319084167,
+      0.012381939217448235,
+      0.017796484753489494
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9530631303787231,
+    "probabilities": [
+      0.9530631303787231,
+      0.007912451401352882,
+      0.039024434983730316
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9110732674598694,
+    "probabilities": [
+      0.9110732674598694,
+      0.036158859729766846,
+      0.052767783403396606
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.965957760810852,
+    "probabilities": [
+      0.965957760810852,
+      0.00792491715401411,
+      0.026117272675037384
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9207269549369812,
+    "probabilities": [
+      0.9207269549369812,
+      0.02805904857814312,
+      0.05121402442455292
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8998264670372009,
+    "probabilities": [
+      0.8998264670372009,
+      0.029545895755290985,
+      0.07062765210866928
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8368763327598572,
+    "probabilities": [
+      0.8368763327598572,
+      0.03664470091462135,
+      0.12647901475429535
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8675379753112793,
+    "probabilities": [
+      0.8675379753112793,
+      0.038215961307287216,
+      0.09424605220556259
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9052464962005615,
+    "probabilities": [
+      0.9052464962005615,
+      0.025172105059027672,
+      0.06958135962486267
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9685197472572327,
+    "probabilities": [
+      0.9685197472572327,
+      0.010905135422945023,
+      0.02057514525949955
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8505126237869263,
+    "probabilities": [
+      0.8505126237869263,
+      0.0636807233095169,
+      0.08580659329891205
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9555148482322693,
+    "probabilities": [
+      0.9555148482322693,
+      0.015789302065968513,
+      0.028695859014987946
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9183530807495117,
+    "probabilities": [
+      0.9183530807495117,
+      0.035832326859235764,
+      0.045814596116542816
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9212179780006409,
+    "probabilities": [
+      0.9212179780006409,
+      0.018402619287371635,
+      0.06037944182753563
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.7671117782592773,
+    "probabilities": [
+      0.7671117782592773,
+      0.09974432736635208,
+      0.13314387202262878
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9362204074859619,
+    "probabilities": [
+      0.9362204074859619,
+      0.013212812133133411,
+      0.05056675896048546
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8566862344741821,
+    "probabilities": [
+      0.8566862344741821,
+      0.0368315652012825,
+      0.10648221522569656
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8866899013519287,
+    "probabilities": [
+      0.8866899013519287,
+      0.017857875674962997,
+      0.09545223414897919
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9076800346374512,
+    "probabilities": [
+      0.9076800346374512,
+      0.017411012202501297,
+      0.07490906864404678
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9582919478416443,
+    "probabilities": [
+      0.9582919478416443,
+      0.013325110077857971,
+      0.028382955119013786
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9668158888816833,
+    "probabilities": [
+      0.9668158888816833,
+      0.005032731220126152,
+      0.028151364997029305
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.97244793176651,
+    "probabilities": [
+      0.97244793176651,
+      0.006883302703499794,
+      0.020668763667345047
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8661580085754395,
+    "probabilities": [
+      0.8661580085754395,
+      0.04045697674155235,
+      0.09338498115539551
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9323790669441223,
+    "probabilities": [
+      0.9323790669441223,
+      0.01947593502700329,
+      0.04814500734210014
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.6233731508255005,
+    "probabilities": [
+      0.6233731508255005,
+      0.0475834421813488,
+      0.32904332876205444
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8016241788864136,
+    "probabilities": [
+      0.8016241788864136,
+      0.08213620632886887,
+      0.11623958498239517
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9322137832641602,
+    "probabilities": [
+      0.9322137832641602,
+      0.017459746450185776,
+      0.050326451659202576
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9199106097221375,
+    "probabilities": [
+      0.9199106097221375,
+      0.04108993336558342,
+      0.038999442011117935
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8311368227005005,
+    "probabilities": [
+      0.8311368227005005,
+      0.06562445312738419,
+      0.1032387837767601
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "walang_sangit",
+    "confidence": 0.5007848739624023,
+    "probabilities": [
+      0.4029252529144287,
+      0.5007848739624023,
+      0.09628984332084656
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9427509903907776,
+    "probabilities": [
+      0.9427509903907776,
+      0.018222657963633537,
+      0.039026372134685516
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9123942255973816,
+    "probabilities": [
+      0.9123942255973816,
+      0.03107707016170025,
+      0.05652879551053047
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.83812016248703,
+    "probabilities": [
+      0.83812016248703,
+      0.033969998359680176,
+      0.127909854054451
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8551165461540222,
+    "probabilities": [
+      0.8551165461540222,
+      0.11041757464408875,
+      0.034465938806533813
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9220025539398193,
+    "probabilities": [
+      0.9220025539398193,
+      0.03314686194062233,
+      0.04485057294368744
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9721207618713379,
+    "probabilities": [
+      0.9721207618713379,
+      0.004311142023652792,
+      0.02356806769967079
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9669874906539917,
+    "probabilities": [
+      0.9669874906539917,
+      0.009862142615020275,
+      0.02315029688179493
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.7739957571029663,
+    "probabilities": [
+      0.7739957571029663,
+      0.0800800696015358,
+      0.14592412114143372
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9356026649475098,
+    "probabilities": [
+      0.9356026649475098,
+      0.021288424730300903,
+      0.04310884699225426
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.6726101636886597,
+    "probabilities": [
+      0.6726101636886597,
+      0.15460355579853058,
+      0.17278631031513214
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9205701351165771,
+    "probabilities": [
+      0.9205701351165771,
+      0.027776667848229408,
+      0.05165322870016098
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8670227527618408,
+    "probabilities": [
+      0.8670227527618408,
+      0.0558311901986599,
+      0.07714615017175674
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9472010135650635,
+    "probabilities": [
+      0.9472010135650635,
+      0.027775706723332405,
+      0.02502340078353882
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9330683350563049,
+    "probabilities": [
+      0.9330683350563049,
+      0.02985144406557083,
+      0.03708018735051155
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8357407450675964,
+    "probabilities": [
+      0.8357407450675964,
+      0.09451668709516525,
+      0.0697425976395607
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9182621836662292,
+    "probabilities": [
+      0.9182621836662292,
+      0.04526681452989578,
+      0.03647106885910034
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9078128337860107,
+    "probabilities": [
+      0.9078128337860107,
+      0.03196915611624718,
+      0.06021803244948387
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.881790041923523,
+    "probabilities": [
+      0.881790041923523,
+      0.0589977391064167,
+      0.059212226420640945
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9547970294952393,
+    "probabilities": [
+      0.9547970294952393,
+      0.01935064233839512,
+      0.025852369144558907
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8243436813354492,
+    "probabilities": [
+      0.8243436813354492,
+      0.12363085895776749,
+      0.05202540010213852
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9555327892303467,
+    "probabilities": [
+      0.9555327892303467,
+      0.011858495883643627,
+      0.03260870277881622
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9432809948921204,
+    "probabilities": [
+      0.9432809948921204,
+      0.018336445093154907,
+      0.0383826419711113
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8694811463356018,
+    "probabilities": [
+      0.8694811463356018,
+      0.09845354408025742,
+      0.032065391540527344
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8141775131225586,
+    "probabilities": [
+      0.8141775131225586,
+      0.03220387548208237,
+      0.15361858904361725
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8792471885681152,
+    "probabilities": [
+      0.8792471885681152,
+      0.018265817314386368,
+      0.10248706489801407
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8502431511878967,
+    "probabilities": [
+      0.8502431511878967,
+      0.04224403575062752,
+      0.10751279443502426
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9120213389396667,
+    "probabilities": [
+      0.9120213389396667,
+      0.03007620945572853,
+      0.057902369648218155
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8870002627372742,
+    "probabilities": [
+      0.8870002627372742,
+      0.05502017214894295,
+      0.05797961354255676
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8773505091667175,
+    "probabilities": [
+      0.8773505091667175,
+      0.05010557174682617,
+      0.07254388183355331
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.7152323126792908,
+    "probabilities": [
+      0.7152323126792908,
+      0.234892338514328,
+      0.04987529665231705
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9305102825164795,
+    "probabilities": [
+      0.9305102825164795,
+      0.02398468554019928,
+      0.0455051064491272
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9028423428535461,
+    "probabilities": [
+      0.9028423428535461,
+      0.021547921001911163,
+      0.07560968399047852
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8772401213645935,
+    "probabilities": [
+      0.8772401213645935,
+      0.0682758241891861,
+      0.05448397621512413
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.5148075819015503,
+    "probabilities": [
+      0.5148075819015503,
+      0.28942930698394775,
+      0.19576320052146912
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9192516803741455,
+    "probabilities": [
+      0.9192516803741455,
+      0.028520634397864342,
+      0.05222774296998978
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8760087490081787,
+    "probabilities": [
+      0.8760087490081787,
+      0.06294993311166763,
+      0.06104135140776634
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8549841642379761,
+    "probabilities": [
+      0.8549841642379761,
+      0.11162940412759781,
+      0.033386435359716415
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.7205981612205505,
+    "probabilities": [
+      0.7205981612205505,
+      0.08984493464231491,
+      0.18955689668655396
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9423008561134338,
+    "probabilities": [
+      0.9423008561134338,
+      0.021053573116660118,
+      0.03664568066596985
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9471738338470459,
+    "probabilities": [
+      0.9471738338470459,
+      0.018379518762230873,
+      0.03444669023156166
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9320271611213684,
+    "probabilities": [
+      0.9320271611213684,
+      0.028122814372181892,
+      0.039850104600191116
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8718363642692566,
+    "probabilities": [
+      0.8718363642692566,
+      0.04590718075633049,
+      0.08225652575492859
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9648857712745667,
+    "probabilities": [
+      0.9648857712745667,
+      0.017637765035033226,
+      0.01747644878923893
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9520167708396912,
+    "probabilities": [
+      0.9520167708396912,
+      0.01276760920882225,
+      0.035215601325035095
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8819392323493958,
+    "probabilities": [
+      0.8819392323493958,
+      0.04064539447426796,
+      0.07741539180278778
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8598816990852356,
+    "probabilities": [
+      0.8598816990852356,
+      0.08295564353466034,
+      0.057162605226039886
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.7077273726463318,
+    "probabilities": [
+      0.7077273726463318,
+      0.19687213003635406,
+      0.09540050476789474
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9399255514144897,
+    "probabilities": [
+      0.9399255514144897,
+      0.012899325229227543,
+      0.04717520996928215
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9176247715950012,
+    "probabilities": [
+      0.9176247715950012,
+      0.05361279472708702,
+      0.028762390837073326
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "walang_sangit",
+    "confidence": 0.41639265418052673,
+    "probabilities": [
+      0.31389084458351135,
+      0.41639265418052673,
+      0.2697164714336395
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9532829523086548,
+    "probabilities": [
+      0.9532829523086548,
+      0.024786468595266342,
+      0.021930456161499023
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9415537118911743,
+    "probabilities": [
+      0.9415537118911743,
+      0.012528370134532452,
+      0.04591793194413185
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9702116250991821,
+    "probabilities": [
+      0.9702116250991821,
+      0.007187166716903448,
+      0.02260119654238224
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8256924748420715,
+    "probabilities": [
+      0.8256924748420715,
+      0.05738773196935654,
+      0.11691972613334656
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9033631682395935,
+    "probabilities": [
+      0.9033631682395935,
+      0.021338846534490585,
+      0.07529795914888382
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9197440147399902,
+    "probabilities": [
+      0.9197440147399902,
+      0.024340180680155754,
+      0.055915843695402145
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9434970021247864,
+    "probabilities": [
+      0.9434970021247864,
+      0.017981523647904396,
+      0.038521528244018555
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.9214880466461182,
+    "probabilities": [
+      0.9214880466461182,
+      0.00906728021800518,
+      0.06944475322961807
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8358080387115479,
+    "probabilities": [
+      0.8358080387115479,
+      0.0910438522696495,
+      0.07314815372228622
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.42799368500709534,
+    "probabilities": [
+      0.42799368500709534,
+      0.42008596658706665,
+      0.1519203633069992
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8607463240623474,
+    "probabilities": [
+      0.8607463240623474,
+      0.04489282891154289,
+      0.09436087310314178
+    ]
+  },
+  {
+    "true_label": "penggerek_batang",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.8584290146827698,
+    "probabilities": [
+      0.8584290146827698,
+      0.056913331151008606,
+      0.08465765416622162
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9205560088157654,
+    "probabilities": [
+      0.031215665861964226,
+      0.9205560088157654,
+      0.048228345811367035
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9798831343650818,
+    "probabilities": [
+      0.009052214212715626,
+      0.9798831343650818,
+      0.011064698919653893
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.853773295879364,
+    "probabilities": [
+      0.046527743339538574,
+      0.853773295879364,
+      0.09969885647296906
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8252862691879272,
+    "probabilities": [
+      0.04089876264333725,
+      0.8252862691879272,
+      0.1338150054216385
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.7748448252677917,
+    "probabilities": [
+      0.06876325607299805,
+      0.7748448252677917,
+      0.15639188885688782
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9257634878158569,
+    "probabilities": [
+      0.03248137980699539,
+      0.9257634878158569,
+      0.0417550764977932
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8597310185432434,
+    "probabilities": [
+      0.09078322350978851,
+      0.8597310185432434,
+      0.04948573186993599
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.742143452167511,
+    "probabilities": [
+      0.20269224047660828,
+      0.742143452167511,
+      0.05516433343291283
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9662590622901917,
+    "probabilities": [
+      0.013353920541703701,
+      0.9662590622901917,
+      0.020387105643749237
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.7609527707099915,
+    "probabilities": [
+      0.11311906576156616,
+      0.7609527707099915,
+      0.1259281486272812
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9691770076751709,
+    "probabilities": [
+      0.014946716837584972,
+      0.9691770076751709,
+      0.015876222401857376
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9750115275382996,
+    "probabilities": [
+      0.008554143831133842,
+      0.9750115275382996,
+      0.01643441431224346
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9239739775657654,
+    "probabilities": [
+      0.030592065304517746,
+      0.9239739775657654,
+      0.04543399438261986
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9180328845977783,
+    "probabilities": [
+      0.04804224893450737,
+      0.9180328845977783,
+      0.03392490744590759
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9136987328529358,
+    "probabilities": [
+      0.029744096100330353,
+      0.9136987328529358,
+      0.05655704811215401
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8237477540969849,
+    "probabilities": [
+      0.05729962885379791,
+      0.8237477540969849,
+      0.11895263940095901
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9341477751731873,
+    "probabilities": [
+      0.012309201993048191,
+      0.9341477751731873,
+      0.053543031215667725
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8159867525100708,
+    "probabilities": [
+      0.10397804528474808,
+      0.8159867525100708,
+      0.08003523200750351
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9384613037109375,
+    "probabilities": [
+      0.02239072136580944,
+      0.9384613037109375,
+      0.039147887378931046
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9220086336135864,
+    "probabilities": [
+      0.023752544075250626,
+      0.9220086336135864,
+      0.054238829761743546
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9123236536979675,
+    "probabilities": [
+      0.02372642792761326,
+      0.9123236536979675,
+      0.06394987553358078
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.7833335995674133,
+    "probabilities": [
+      0.12047228217124939,
+      0.7833335995674133,
+      0.09619417041540146
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8966950178146362,
+    "probabilities": [
+      0.0379338338971138,
+      0.8966950178146362,
+      0.06537118554115295
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.959376335144043,
+    "probabilities": [
+      0.016303284093737602,
+      0.959376335144043,
+      0.024320341646671295
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.933846116065979,
+    "probabilities": [
+      0.014243491925299168,
+      0.933846116065979,
+      0.051910463720560074
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9490676522254944,
+    "probabilities": [
+      0.01523915771394968,
+      0.9490676522254944,
+      0.035693179816007614
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9281243681907654,
+    "probabilities": [
+      0.010997463017702103,
+      0.9281243681907654,
+      0.06087812781333923
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9144866466522217,
+    "probabilities": [
+      0.01413709856569767,
+      0.9144866466522217,
+      0.07137628644704819
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9321434497833252,
+    "probabilities": [
+      0.024357430636882782,
+      0.9321434497833252,
+      0.043499063700437546
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.892831027507782,
+    "probabilities": [
+      0.028471311554312706,
+      0.892831027507782,
+      0.07869762182235718
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8400892019271851,
+    "probabilities": [
+      0.035014498978853226,
+      0.8400892019271851,
+      0.12489637732505798
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9339528679847717,
+    "probabilities": [
+      0.020687561482191086,
+      0.9339528679847717,
+      0.04535957798361778
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8974289894104004,
+    "probabilities": [
+      0.019035805016756058,
+      0.8974289894104004,
+      0.08353521674871445
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.5816558599472046,
+    "probabilities": [
+      0.0434897355735302,
+      0.5816558599472046,
+      0.3748544752597809
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9363646507263184,
+    "probabilities": [
+      0.01578754559159279,
+      0.9363646507263184,
+      0.04784784093499184
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9858903884887695,
+    "probabilities": [
+      0.007954233326017857,
+      0.9858903884887695,
+      0.006155321840196848
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9159075021743774,
+    "probabilities": [
+      0.028002241626381874,
+      0.9159075021743774,
+      0.05609024316072464
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8781783580780029,
+    "probabilities": [
+      0.04906926676630974,
+      0.8781783580780029,
+      0.07275235652923584
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.7886236310005188,
+    "probabilities": [
+      0.1622377336025238,
+      0.7886236310005188,
+      0.04913864657282829
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8334884643554688,
+    "probabilities": [
+      0.05446276068687439,
+      0.8334884643554688,
+      0.11204875260591507
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.48096898198127747,
+    "probabilities": [
+      0.403692364692688,
+      0.48096898198127747,
+      0.11533867567777634
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.948567271232605,
+    "probabilities": [
+      0.01846718229353428,
+      0.948567271232605,
+      0.032965533435344696
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9660187363624573,
+    "probabilities": [
+      0.009256990626454353,
+      0.9660187363624573,
+      0.024724239483475685
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9090461730957031,
+    "probabilities": [
+      0.030306579545140266,
+      0.9090461730957031,
+      0.06064721941947937
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9234129190444946,
+    "probabilities": [
+      0.0461178794503212,
+      0.9234129190444946,
+      0.030469195917248726
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9703337550163269,
+    "probabilities": [
+      0.014791752211749554,
+      0.9703337550163269,
+      0.01487448439002037
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8614875078201294,
+    "probabilities": [
+      0.07014547288417816,
+      0.8614875078201294,
+      0.06836704909801483
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8880072236061096,
+    "probabilities": [
+      0.022005002945661545,
+      0.8880072236061096,
+      0.08998782932758331
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9246652126312256,
+    "probabilities": [
+      0.05443790927529335,
+      0.9246652126312256,
+      0.02089698426425457
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.541715681552887,
+    "probabilities": [
+      0.14385494589805603,
+      0.541715681552887,
+      0.3144293427467346
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9082641005516052,
+    "probabilities": [
+      0.06355170905590057,
+      0.9082641005516052,
+      0.02818427048623562
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8395283222198486,
+    "probabilities": [
+      0.05882168188691139,
+      0.8395283222198486,
+      0.10164999216794968
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9450193643569946,
+    "probabilities": [
+      0.014240667223930359,
+      0.9450193643569946,
+      0.040739987045526505
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8587678074836731,
+    "probabilities": [
+      0.05951543524861336,
+      0.8587678074836731,
+      0.08171679079532623
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9451853632926941,
+    "probabilities": [
+      0.02091406285762787,
+      0.9451853632926941,
+      0.03390059992671013
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.7315639853477478,
+    "probabilities": [
+      0.15694186091423035,
+      0.7315639853477478,
+      0.11149407923221588
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8990024328231812,
+    "probabilities": [
+      0.011625791899859905,
+      0.8990024328231812,
+      0.08937182277441025
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9114980101585388,
+    "probabilities": [
+      0.03611777350306511,
+      0.9114980101585388,
+      0.052384212613105774
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.973702073097229,
+    "probabilities": [
+      0.014464138075709343,
+      0.973702073097229,
+      0.01183383073657751
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.957286536693573,
+    "probabilities": [
+      0.02581997960805893,
+      0.957286536693573,
+      0.016893533989787102
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8584291338920593,
+    "probabilities": [
+      0.014579425565898418,
+      0.8584291338920593,
+      0.12699146568775177
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9291163682937622,
+    "probabilities": [
+      0.02211170829832554,
+      0.9291163682937622,
+      0.04877198114991188
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9561282992362976,
+    "probabilities": [
+      0.020071949809789658,
+      0.9561282992362976,
+      0.0237997155636549
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8810939192771912,
+    "probabilities": [
+      0.061304301023483276,
+      0.8810939192771912,
+      0.057601843029260635
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.46515747904777527,
+    "probabilities": [
+      0.29242581129074097,
+      0.46515747904777527,
+      0.24241675436496735
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8127793669700623,
+    "probabilities": [
+      0.1512552946805954,
+      0.8127793669700623,
+      0.03596525266766548
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.949181079864502,
+    "probabilities": [
+      0.02994396910071373,
+      0.949181079864502,
+      0.020874904468655586
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9803116321563721,
+    "probabilities": [
+      0.002920479979366064,
+      0.9803116321563721,
+      0.016767915338277817
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9338172078132629,
+    "probabilities": [
+      0.028646379709243774,
+      0.9338172078132629,
+      0.03753646835684776
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.925289511680603,
+    "probabilities": [
+      0.02889150194823742,
+      0.925289511680603,
+      0.04581902176141739
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9280328750610352,
+    "probabilities": [
+      0.018376505002379417,
+      0.9280328750610352,
+      0.05359061434864998
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.5588372945785522,
+    "probabilities": [
+      0.21601030230522156,
+      0.5588372945785522,
+      0.22515244781970978
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.6542417407035828,
+    "probabilities": [
+      0.11277566850185394,
+      0.6542417407035828,
+      0.23298251628875732
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9706154465675354,
+    "probabilities": [
+      0.008844695053994656,
+      0.9706154465675354,
+      0.020539801567792892
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8764981627464294,
+    "probabilities": [
+      0.07750269025564194,
+      0.8764981627464294,
+      0.04599911719560623
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9707931280136108,
+    "probabilities": [
+      0.003405539784580469,
+      0.9707931280136108,
+      0.025801388546824455
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9506842494010925,
+    "probabilities": [
+      0.02252352423965931,
+      0.9506842494010925,
+      0.02679215930402279
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9419259428977966,
+    "probabilities": [
+      0.02863137796521187,
+      0.9419259428977966,
+      0.029442723840475082
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.868949294090271,
+    "probabilities": [
+      0.055219464004039764,
+      0.868949294090271,
+      0.07583130151033401
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9668514132499695,
+    "probabilities": [
+      0.020762665197253227,
+      0.9668514132499695,
+      0.01238593365997076
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8473560810089111,
+    "probabilities": [
+      0.07515869289636612,
+      0.8473560810089111,
+      0.07748527824878693
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9123768210411072,
+    "probabilities": [
+      0.036119021475315094,
+      0.9123768210411072,
+      0.051504094153642654
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.6529849767684937,
+    "probabilities": [
+      0.6529849767684937,
+      0.23182809352874756,
+      0.11518701910972595
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8725271821022034,
+    "probabilities": [
+      0.0645473375916481,
+      0.8725271821022034,
+      0.06292545050382614
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9535536766052246,
+    "probabilities": [
+      0.01547270081937313,
+      0.9535536766052246,
+      0.030973633751273155
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9111615419387817,
+    "probabilities": [
+      0.031998734921216965,
+      0.9111615419387817,
+      0.05683978646993637
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8242917060852051,
+    "probabilities": [
+      0.14622433483600616,
+      0.8242917060852051,
+      0.029484011232852936
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9323722124099731,
+    "probabilities": [
+      0.013768520206212997,
+      0.9323722124099731,
+      0.05385931581258774
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.870627224445343,
+    "probabilities": [
+      0.08749300241470337,
+      0.870627224445343,
+      0.04187971353530884
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9444314241409302,
+    "probabilities": [
+      0.026840226724743843,
+      0.9444314241409302,
+      0.02872834913432598
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9031034111976624,
+    "probabilities": [
+      0.03869181498885155,
+      0.9031034111976624,
+      0.05820467323064804
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.5953512191772461,
+    "probabilities": [
+      0.3172958195209503,
+      0.5953512191772461,
+      0.08735301345586777
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9342204928398132,
+    "probabilities": [
+      0.019965939223766327,
+      0.9342204928398132,
+      0.045813579112291336
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8132625222206116,
+    "probabilities": [
+      0.03836929798126221,
+      0.8132625222206116,
+      0.1483682096004486
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8023048043251038,
+    "probabilities": [
+      0.0835372805595398,
+      0.8023048043251038,
+      0.11415781080722809
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8982663154602051,
+    "probabilities": [
+      0.05239534378051758,
+      0.8982663154602051,
+      0.04933828487992287
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8451378345489502,
+    "probabilities": [
+      0.026259778067469597,
+      0.8451378345489502,
+      0.12860243022441864
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8821584582328796,
+    "probabilities": [
+      0.041296593844890594,
+      0.8821584582328796,
+      0.07654497027397156
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.4694512188434601,
+    "probabilities": [
+      0.21775394678115845,
+      0.4694512188434601,
+      0.3127948045730591
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.9216970205307007,
+    "probabilities": [
+      0.03353789076209068,
+      0.9216970205307007,
+      0.044765058904886246
+    ]
+  },
+  {
+    "true_label": "walang_sangit",
+    "pred_label": "walang_sangit",
+    "confidence": 0.8871243596076965,
+    "probabilities": [
+      0.08110890537500381,
+      0.8871243596076965,
+      0.03176676481962204
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9378302097320557,
+    "probabilities": [
+      0.030561404302716255,
+      0.03160836175084114,
+      0.9378302097320557
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.944229006767273,
+    "probabilities": [
+      0.02749447710812092,
+      0.02827645093202591,
+      0.944229006767273
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.931709885597229,
+    "probabilities": [
+      0.048365380614995956,
+      0.019924767315387726,
+      0.931709885597229
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9329873919487,
+    "probabilities": [
+      0.027309559285640717,
+      0.03970307484269142,
+      0.9329873919487
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9710786938667297,
+    "probabilities": [
+      0.007477182894945145,
+      0.021444061771035194,
+      0.9710786938667297
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9580700993537903,
+    "probabilities": [
+      0.02663361094892025,
+      0.015296240337193012,
+      0.9580700993537903
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9493482112884521,
+    "probabilities": [
+      0.030185893177986145,
+      0.020465826615691185,
+      0.9493482112884521
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9225941300392151,
+    "probabilities": [
+      0.03013709746301174,
+      0.047268740832805634,
+      0.9225941300392151
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9584013223648071,
+    "probabilities": [
+      0.025099338963627815,
+      0.01649928279221058,
+      0.9584013223648071
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9309351444244385,
+    "probabilities": [
+      0.031034249812364578,
+      0.038030628114938736,
+      0.9309351444244385
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9421347975730896,
+    "probabilities": [
+      0.03787543252110481,
+      0.01998981460928917,
+      0.9421347975730896
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9665738344192505,
+    "probabilities": [
+      0.0162198469042778,
+      0.01720631867647171,
+      0.9665738344192505
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9607192873954773,
+    "probabilities": [
+      0.026776675134897232,
+      0.012504033744335175,
+      0.9607192873954773
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.8973933458328247,
+    "probabilities": [
+      0.06500844657421112,
+      0.037598174065351486,
+      0.8973933458328247
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.7925582528114319,
+    "probabilities": [
+      0.18490105867385864,
+      0.02254066802561283,
+      0.7925582528114319
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9745624661445618,
+    "probabilities": [
+      0.017581146210432053,
+      0.00785636343061924,
+      0.9745624661445618
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9782740473747253,
+    "probabilities": [
+      0.009132170118391514,
+      0.012593780644237995,
+      0.9782740473747253
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9273388385772705,
+    "probabilities": [
+      0.0235957819968462,
+      0.04906536638736725,
+      0.9273388385772705
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.8902333974838257,
+    "probabilities": [
+      0.04093672335147858,
+      0.06882986426353455,
+      0.8902333974838257
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9622971415519714,
+    "probabilities": [
+      0.024509411305189133,
+      0.013193419203162193,
+      0.9622971415519714
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.968566358089447,
+    "probabilities": [
+      0.018657086417078972,
+      0.012776561081409454,
+      0.968566358089447
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9402655363082886,
+    "probabilities": [
+      0.019498581066727638,
+      0.04023585841059685,
+      0.9402655363082886
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.925613284111023,
+    "probabilities": [
+      0.016474809497594833,
+      0.05791189894080162,
+      0.925613284111023
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.7392677068710327,
+    "probabilities": [
+      0.17135080695152283,
+      0.08938155323266983,
+      0.7392677068710327
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9583626985549927,
+    "probabilities": [
+      0.023198455572128296,
+      0.01843886636197567,
+      0.9583626985549927
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9627350568771362,
+    "probabilities": [
+      0.02360249124467373,
+      0.013662504032254219,
+      0.9627350568771362
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9345641136169434,
+    "probabilities": [
+      0.05413169041275978,
+      0.011304182931780815,
+      0.9345641136169434
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9643442630767822,
+    "probabilities": [
+      0.02073848806321621,
+      0.014917236752808094,
+      0.9643442630767822
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9049021005630493,
+    "probabilities": [
+      0.03929745405912399,
+      0.05580049008131027,
+      0.9049021005630493
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9022194147109985,
+    "probabilities": [
+      0.06985760480165482,
+      0.027922943234443665,
+      0.9022194147109985
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9234040975570679,
+    "probabilities": [
+      0.04438325762748718,
+      0.03221265226602554,
+      0.9234040975570679
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9177775382995605,
+    "probabilities": [
+      0.05646873638033867,
+      0.025753701105713844,
+      0.9177775382995605
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9771173596382141,
+    "probabilities": [
+      0.00892377644777298,
+      0.01395884808152914,
+      0.9771173596382141
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9269981384277344,
+    "probabilities": [
+      0.03291917219758034,
+      0.0400826632976532,
+      0.9269981384277344
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9287888407707214,
+    "probabilities": [
+      0.055050987750291824,
+      0.01616019755601883,
+      0.9287888407707214
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9748362302780151,
+    "probabilities": [
+      0.014639859087765217,
+      0.010523954406380653,
+      0.9748362302780151
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9654061198234558,
+    "probabilities": [
+      0.01869244873523712,
+      0.015901440754532814,
+      0.9654061198234558
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9812830686569214,
+    "probabilities": [
+      0.010373560711741447,
+      0.008343427442014217,
+      0.9812830686569214
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9513707756996155,
+    "probabilities": [
+      0.02928437478840351,
+      0.019344884902238846,
+      0.9513707756996155
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9811125993728638,
+    "probabilities": [
+      0.010239600203931332,
+      0.008647840470075607,
+      0.9811125993728638
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9561892151832581,
+    "probabilities": [
+      0.017538178712129593,
+      0.02627260610461235,
+      0.9561892151832581
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9451085925102234,
+    "probabilities": [
+      0.02475392259657383,
+      0.030137518420815468,
+      0.9451085925102234
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.920671284198761,
+    "probabilities": [
+      0.03201739490032196,
+      0.04731132835149765,
+      0.920671284198761
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9853008389472961,
+    "probabilities": [
+      0.00890939962118864,
+      0.005789735820144415,
+      0.9853008389472961
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.7205593585968018,
+    "probabilities": [
+      0.19042308628559113,
+      0.08901751786470413,
+      0.7205593585968018
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.975382924079895,
+    "probabilities": [
+      0.015078009106218815,
+      0.009539037011563778,
+      0.975382924079895
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.8252314329147339,
+    "probabilities": [
+      0.15122589468955994,
+      0.02354264445602894,
+      0.8252314329147339
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9634191393852234,
+    "probabilities": [
+      0.013234555721282959,
+      0.02334633655846119,
+      0.9634191393852234
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.921927809715271,
+    "probabilities": [
+      0.032532066106796265,
+      0.04554009810090065,
+      0.921927809715271
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.8994751572608948,
+    "probabilities": [
+      0.04411759600043297,
+      0.05640725418925285,
+      0.8994751572608948
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9552664160728455,
+    "probabilities": [
+      0.025280797854065895,
+      0.019452743232250214,
+      0.9552664160728455
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9325695037841797,
+    "probabilities": [
+      0.030066009610891342,
+      0.03736447915434837,
+      0.9325695037841797
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.7424063086509705,
+    "probabilities": [
+      0.1627625823020935,
+      0.09483109414577484,
+      0.7424063086509705
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.956939160823822,
+    "probabilities": [
+      0.0027342792600393295,
+      0.040326621383428574,
+      0.956939160823822
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9391689300537109,
+    "probabilities": [
+      0.021710330620408058,
+      0.039120715111494064,
+      0.9391689300537109
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.6784911155700684,
+    "probabilities": [
+      0.23684003949165344,
+      0.08466887474060059,
+      0.6784911155700684
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.825489342212677,
+    "probabilities": [
+      0.15765422582626343,
+      0.016856389120221138,
+      0.825489342212677
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9503865838050842,
+    "probabilities": [
+      0.03148121386766434,
+      0.018132157623767853,
+      0.9503865838050842
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9504585266113281,
+    "probabilities": [
+      0.018487250432372093,
+      0.03105430118739605,
+      0.9504585266113281
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9383822679519653,
+    "probabilities": [
+      0.041094619780778885,
+      0.020523197948932648,
+      0.9383822679519653
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.914484441280365,
+    "probabilities": [
+      0.04946516081690788,
+      0.03605033829808235,
+      0.914484441280365
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.972833514213562,
+    "probabilities": [
+      0.015137017704546452,
+      0.012029443867504597,
+      0.972833514213562
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9696051478385925,
+    "probabilities": [
+      0.011792954057455063,
+      0.01860181987285614,
+      0.9696051478385925
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9699075222015381,
+    "probabilities": [
+      0.01828714832663536,
+      0.011805376969277859,
+      0.9699075222015381
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.986323893070221,
+    "probabilities": [
+      0.005651512183248997,
+      0.008024531416594982,
+      0.986323893070221
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9778857231140137,
+    "probabilities": [
+      0.005182977300137281,
+      0.016931230202317238,
+      0.9778857231140137
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9817286133766174,
+    "probabilities": [
+      0.00744003988802433,
+      0.010831288062036037,
+      0.9817286133766174
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9325791001319885,
+    "probabilities": [
+      0.026302531361579895,
+      0.0411183200776577,
+      0.9325791001319885
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.91293865442276,
+    "probabilities": [
+      0.030635051429271698,
+      0.05642632395029068,
+      0.91293865442276
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9641794562339783,
+    "probabilities": [
+      0.019915932789444923,
+      0.015904629603028297,
+      0.9641794562339783
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9537248611450195,
+    "probabilities": [
+      0.025017024949193,
+      0.02125815488398075,
+      0.9537248611450195
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9512959122657776,
+    "probabilities": [
+      0.014355703257024288,
+      0.034348390996456146,
+      0.9512959122657776
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9381328821182251,
+    "probabilities": [
+      0.0389198362827301,
+      0.022947296500205994,
+      0.9381328821182251
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9685230851173401,
+    "probabilities": [
+      0.015912795439362526,
+      0.015564119443297386,
+      0.9685230851173401
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9756616353988647,
+    "probabilities": [
+      0.012649639509618282,
+      0.011688683182001114,
+      0.9756616353988647
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9285427927970886,
+    "probabilities": [
+      0.03964579105377197,
+      0.03181137889623642,
+      0.9285427927970886
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9265614151954651,
+    "probabilities": [
+      0.029348287731409073,
+      0.04409032687544823,
+      0.9265614151954651
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9674372673034668,
+    "probabilities": [
+      0.01471211388707161,
+      0.017850590869784355,
+      0.9674372673034668
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9715837240219116,
+    "probabilities": [
+      0.02285323478281498,
+      0.005563077516853809,
+      0.9715837240219116
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9436848163604736,
+    "probabilities": [
+      0.007622197736054659,
+      0.048693008720874786,
+      0.9436848163604736
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9081899523735046,
+    "probabilities": [
+      0.01655460335314274,
+      0.07525543123483658,
+      0.9081899523735046
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.8785498142242432,
+    "probabilities": [
+      0.06656673550605774,
+      0.054883476346731186,
+      0.8785498142242432
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.957706093788147,
+    "probabilities": [
+      0.021522467955946922,
+      0.020771455019712448,
+      0.957706093788147
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9442371726036072,
+    "probabilities": [
+      0.025193918496370316,
+      0.030568893998861313,
+      0.9442371726036072
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9755722284317017,
+    "probabilities": [
+      0.01606534793972969,
+      0.00836241990327835,
+      0.9755722284317017
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9447270035743713,
+    "probabilities": [
+      0.034720830619335175,
+      0.02055216021835804,
+      0.9447270035743713
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9333190321922302,
+    "probabilities": [
+      0.024850616231560707,
+      0.04183033108711243,
+      0.9333190321922302
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.916103720664978,
+    "probabilities": [
+      0.060127679258584976,
+      0.0237685889005661,
+      0.916103720664978
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9118959307670593,
+    "probabilities": [
+      0.028774451464414597,
+      0.05932966619729996,
+      0.9118959307670593
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9764989018440247,
+    "probabilities": [
+      0.006468571722507477,
+      0.017032520845532417,
+      0.9764989018440247
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.965116560459137,
+    "probabilities": [
+      0.010535755194723606,
+      0.024347670376300812,
+      0.965116560459137
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.6279653310775757,
+    "probabilities": [
+      0.6279653310775757,
+      0.17760081589221954,
+      0.1944337785243988
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9773837327957153,
+    "probabilities": [
+      0.007392088416963816,
+      0.01522421557456255,
+      0.9773837327957153
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.6575709581375122,
+    "probabilities": [
+      0.24416615068912506,
+      0.09826289117336273,
+      0.6575709581375122
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.8479955792427063,
+    "probabilities": [
+      0.0547579750418663,
+      0.09724646806716919,
+      0.8479955792427063
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.6547280550003052,
+    "probabilities": [
+      0.6547280550003052,
+      0.2000921666622162,
+      0.14517980813980103
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9797396063804626,
+    "probabilities": [
+      0.005935940891504288,
+      0.014324463903903961,
+      0.9797396063804626
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9409786462783813,
+    "probabilities": [
+      0.018028290942311287,
+      0.040993086993694305,
+      0.9409786462783813
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "walang_sangit",
+    "confidence": 0.4574764668941498,
+    "probabilities": [
+      0.13733766973018646,
+      0.4574764668941498,
+      0.4051857888698578
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "penggerek_batang",
+    "confidence": 0.6351013779640198,
+    "probabilities": [
+      0.6351013779640198,
+      0.13125461339950562,
+      0.23364397883415222
+    ]
+  },
+  {
+    "true_label": "wereng_batang_coklat",
+    "pred_label": "wereng_batang_coklat",
+    "confidence": 0.9353809952735901,
+    "probabilities": [
+      0.049318138509988785,
+      0.01530088484287262,
+      0.9353809952735901
+    ]
+  }
+]
